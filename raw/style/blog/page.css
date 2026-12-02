@@ -1,0 +1,43 @@
+[css-align-items="center"] { align-items: center; }
+
+[css-aspect-ratio="16 / 9"] { aspect-ratio: 16 / 9; }
+
+[css-color="#777777"] { color: rgb(119, 119, 119); }
+
+[css-display="flex"] { display: flex; }
+
+[css-flex-direction="column"] { flex-direction: column; }
+
+[css-flex-direction="row"] { flex-direction: row; }
+
+[css-flex="1"] { flex: 1 1 0%; }
+
+[css-font-size="13px"] { font-size: 13px; }
+
+[css-font-size="32px"] { font-size: 32px; }
+
+[css-font-weight="bolder"] { font-weight: bolder; }
+
+[css-gap="10px"] { gap: 10px; }
+
+[css-gap="20px"] { gap: 20px; }
+
+[css-margin="auto"] { margin: auto; }
+
+[css-padding="100px 50px"] { padding: 100px 50px; }
+
+[css-padding="20px 0"] { padding: 20px 0px; }
+
+[css-text-transform="uppercase"] { text-transform: uppercase; }
+
+[css-width="240px"] { width: 240px; }
+
+[css-width="960px"] { width: 960px; }
+
+@media screen and (max-width: 960px) {
+  [css-dw960px-width="120px"] { width: 120px; }
+}
+
+@media screen and (max-width: 480px) {
+  [css-dw480px-width="80px"] { width: 80px; }
+}
