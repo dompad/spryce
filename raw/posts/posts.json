@@ -46,5 +46,23 @@
             "connected-living",
             "energy-efficiency"
         ]
+    },
+    {
+        "description": "Discover the beauty of slowing down, embracing the present moment, and finding greater happiness through simple everyday experiences.",
+        "image": "/raw/posts/the-art-of-slow-living-finding-happiness-in-everyday-moments/image.png",
+        "slug": "the-art-of-slow-living-finding-happiness-in-everyday-moments",
+        "title": "The Art of Slow Living: Finding Happiness in Everyday Moments",
+        "created": 1796332470,
+        "category": "Lifestyle",
+        "tags": [
+            "slow-living",
+            "mindfulness",
+            "happiness",
+            "personal-growth",
+            "mental-wellness",
+            "self-care",
+            "work-life-balance",
+            "simple-living"
+        ]
     }
 ]
