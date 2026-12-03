@@ -58,5 +58,15 @@
         "slug": "/photo",
         "title": "Photo",
         "visibility": false
+    },
+    {
+        "main": true,
+        "noindex": false,
+        "page": "page.work.html",
+        "pages": false,
+        "popup": true,
+        "slug": "/work",
+        "title": "Work",
+        "visibility": false
     }
 ]
