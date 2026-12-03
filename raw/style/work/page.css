@@ -1,0 +1,13 @@
+[css-aspect-ratio="2 / 3"] { aspect-ratio: 2 / 3; }
+
+[css-display="grid"] { display: grid; }
+
+[css-flex-direction="column"] { flex-direction: column; }
+
+[css-flex="1"] { flex: 1 1 0%; }
+
+[css-gap="20px"] { gap: 20px; }
+
+[css-grid-template-columns="repeat(3, minmax(0, 1fr))"] { grid-template-columns: repeat(3, minmax(0px, 1fr)); }
+
+[css-padding="100px 50px"] { padding: 100px 50px; }
