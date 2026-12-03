@@ -1,10 +1,8 @@
-[css-align-items="center"] { align-items: center; }
+[css-aspect-ratio="10 / 11"] { aspect-ratio: 10 / 11; }
 
 [css-aspect-ratio="16 / 9"] { aspect-ratio: 16 / 9; }
 
-[css-color="#777777"] { color: rgb(119, 119, 119); }
-
-[css-display="flex"] { display: flex; }
+[css-flex-direction="column"] { flex-direction: column; }
 
 [css-flex-direction="column"] { flex-direction: column; }
 
@@ -12,32 +10,66 @@
 
 [css-flex="1"] { flex: 1 1 0%; }
 
+[css-flex="1"] { flex: 1 1 0%; }
+
+[css-font-family="Times New Roman"] { font-family: "Times New Roman"; }
+
+[css-font-family="Times New Roman"] { font-family: "Times New Roman"; }
+
 [css-font-size="13px"] { font-size: 13px; }
 
-[css-font-size="32px"] { font-size: 32px; }
+[css-font-size="24px"] { font-size: 24px; }
 
-[css-font-weight="bolder"] { font-weight: bolder; }
+[css-font-size="60px"] { font-size: 60px; }
 
-[css-gap="10px"] { gap: 10px; }
+[css-font-size="60px"] { font-size: 60px; }
+
+[css-gap="100px"] { gap: 100px; }
 
 [css-gap="20px"] { gap: 20px; }
 
-[css-margin="auto"] { margin: auto; }
+[css-margin-top="72px"] { margin-top: 72px; }
 
 [css-padding="100px 50px"] { padding: 100px 50px; }
 
-[css-padding="20px 0"] { padding: 20px 0px; }
+[css-padding="100px 50px"] { padding: 100px 50px; }
 
-[css-text-transform="uppercase"] { text-transform: uppercase; }
+[css-position="absolute"] { position: absolute; }
 
-[css-width="240px"] { width: 240px; }
+[css-text-decoration="underline"] { text-decoration: underline; }
 
-[css-width="960px"] { width: 960px; }
+[css-top="0"] { top: 0px; }
+
+[css-width="100%"] { width: 100%; }
+
+@media screen and (max-width: 1280px) {
+  [css-dw1280px-font-size="48px"] { font-size: 48px; }
+}
+
+@media screen and (max-width: 1080px) {
+  [css-dw1080px-font-size="36px"] { font-size: 36px; }
+}
 
 @media screen and (max-width: 960px) {
-  [css-dw960px-width="120px"] { width: 120px; }
+  [css-dw960px-flex-direction="column"] { flex-direction: column; }
+}
+
+@media screen and (max-width: 960px) {
+  [css-dw960px-gap="0"] { gap: 0px; }
 }
 
 @media screen and (max-width: 480px) {
-  [css-dw480px-width="80px"] { width: 80px; }
+  [css-dw480px-font-size="24px"] { font-size: 24px; }
+}
+
+@media screen and (max-width: 768px) {
+  [css-dw768px-aspect-ratio="11 / 10"] { aspect-ratio: 11 / 10; }
+}
+
+@media screen and (max-width: 768px) {
+  [css-dw768px-flex-direction="column"] { flex-direction: column; }
+}
+
+@media screen and (max-width: 768px) {
+  [css-dw768px-width="100%"] { width: 100%; }
 }
