@@ -1,0 +1,10 @@
+{
+    "main": true,
+    "noindex": false,
+    "page": "page.work.html",
+    "pages": false,
+    "popup": true,
+    "slug": "/work",
+    "title": "Work",
+    "visibility": false
+}
