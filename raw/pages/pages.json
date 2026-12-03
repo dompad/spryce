@@ -52,16 +52,6 @@
     {
         "main": true,
         "noindex": false,
-        "page": "page.photo.html",
-        "pages": false,
-        "popup": true,
-        "slug": "/photo",
-        "title": "Photo",
-        "visibility": false
-    },
-    {
-        "main": true,
-        "noindex": false,
         "page": "page.work.html",
         "pages": false,
         "popup": true,
