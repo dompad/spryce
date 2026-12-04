@@ -1,16 +1,16 @@
 <block media="posts" data-id="slug:1">
     <section>
-        <card css-padding="50px">
+        <card css-padding="50px" css-width="100%">
             <section css-flex-direction="column">
-                <box>
+                <box css-width="100%">
                     <section>
-                        <picture data-name="image"></picture>                            
+                        <picture data-name="image" css-aspect-ratio="2 / 1"></picture>                            
                     </section>
                 </box>
-                <box>
+                <box css-width="100%">
                     <section css-flex-direction="column">
-                        <text css-font-size="36px" css-font-weight="bolder" css-padding="20px" data-name="title"></text>
-                        <text css-font-size="36px" css-padding="20px" data-name="description"></text>
+                        <text css-font-size="36px" css-font-weight="bolder" css-padding="20px 0" data-name="title" oninput="framework.tools.oninput(event)" onpaste="framework.tools.onpaste(event)"></text>
+                        <text css-font-size="36px" css-padding="20px 0" data-name="description" oninput="framework.tools.oninput(event)" onpaste="framework.tools.onpaste(event)"></text>
                         <text css-font-size="24px" data-name="body"></text>                            
                     </section>
                 </box>
