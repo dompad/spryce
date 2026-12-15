@@ -5,5 +5,12 @@
         "title": "lamps over kitchen table",
         "src": "https://images.pexels.com/photos/18859021/pexels-photo-18859021.jpeg",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "a-kitchen-in-a-restaurant",
+        "title": "a kitchen in a restaurant",
+        "src": "image.jpg",
+        "tags": []
     }
 ]
