@@ -12,5 +12,12 @@
         "title": "a kitchen in a restaurant",
         "src": "image.jpg",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "elegant-dining-area-with-outdoor-pool-view",
+        "title": "elegant dining area with outdoor pool view",
+        "src": "https://images.pexels.com/photos/30211370/pexels-photo-30211370.jpeg",
+        "tags": []
     }
 ]
