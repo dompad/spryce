@@ -19,5 +19,12 @@
         "title": "elegant dining area with outdoor pool view",
         "src": "https://images.pexels.com/photos/30211370/pexels-photo-30211370.jpeg",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "brown-wooden-chairs-and-table",
+        "title": "brown wooden chairs and table",
+        "src": "https://images.pexels.com/photos/3656787/pexels-photo-3656787.jpeg",
+        "tags": []
     }
 ]
